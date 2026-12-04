@@ -1,0 +1,291 @@
+{
+ "generated_at": "2026-12-04T14:10:01-05:00",
+ "automations": [
+  {
+   "id": "rob",
+   "name": "Rob",
+   "schedule": "Every 5 min, Sun\u2013Fri, 8:30 AM\u20136 PM",
+   "status": "success",
+   "detail": "",
+   "last_run": "2026-12-04T14:00:19-05:00",
+   "today_runs": 34,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-04T14:00:19-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-04T13:50:20-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-04T13:40:20-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-04T13:30:21-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-04T13:20:48-05:00",
+     "status": "success",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "charts",
+   "name": "Unwritten Charts",
+   "schedule": "6 PM and 7 PM, Mon\u2013Thu",
+   "status": "success",
+   "detail": "",
+   "last_run": "2026-12-03T19:04:07-05:00",
+   "today_runs": 0,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-03T19:04:07-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-03T18:04:55-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-03T12:04:14-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-02T19:03:36-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-02T18:03:39-05:00",
+     "status": "success",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "preauth",
+   "name": "Pre-Auth Dashboard",
+   "schedule": "9 AM, 1 PM and 6:30 PM, Sun\u2013Fri",
+   "status": "success",
+   "detail": "",
+   "last_run": "2026-12-04T13:07:52-05:00",
+   "today_runs": 2,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-04T13:07:52-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-04T09:07:56-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-03T18:36:50-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-03T13:07:36-05:00",
+     "status": "success",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-03T09:12:17-05:00",
+     "status": "success",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "id": "recall",
+   "name": "APP-MC Recall",
+   "schedule": "11 AM daily",
+   "status": "success",
+   "detail": "2 sent",
+   "last_run": "2026-12-04T11:02:40-05:00",
+   "today_runs": 1,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-04T11:02:40-05:00",
+     "status": "success",
+     "detail": "2 sent"
+    },
+    {
+     "time": "2026-12-03T11:02:06-05:00",
+     "status": "success",
+     "detail": "None due"
+    },
+    {
+     "time": "2026-12-02T11:01:17-05:00",
+     "status": "success",
+     "detail": "None due"
+    }
+   ]
+  },
+  {
+   "id": "hmo",
+   "name": "HMO Status Bot",
+   "schedule": "Nightly 7:30 PM\u20138:00 AM",
+   "status": "success",
+   "detail": "62 patients checked",
+   "last_run": "2026-12-03T16:17:00-05:00",
+   "today_runs": 0,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-03T16:17:00-05:00",
+     "status": "success",
+     "detail": "62 patients checked"
+    },
+    {
+     "time": "2026-12-03T15:22:00-05:00",
+     "status": "failed",
+     "detail": "Stopped at a portal login, 0 patients checked"
+    },
+    {
+     "time": "2026-11-30T11:43:00-05:00",
+     "status": "success",
+     "detail": "34 patients checked"
+    },
+    {
+     "time": "2026-11-26T19:41:00-05:00",
+     "status": "success",
+     "detail": "31 patients checked"
+    },
+    {
+     "time": "2026-11-26T16:08:00-05:00",
+     "status": "failed",
+     "detail": "Stopped before finishing"
+    }
+   ]
+  },
+  {
+   "id": "sched",
+   "name": "Tomorrow's Schedule (WhatsApp)",
+   "schedule": "3 PM daily",
+   "status": "success",
+   "detail": "Tomorrow's list sent to WhatsApp",
+   "last_run": "2026-12-03T15:02:03-05:00",
+   "today_runs": 0,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-03T15:02:03-05:00",
+     "status": "success",
+     "detail": "Tomorrow's list sent to WhatsApp"
+    },
+    {
+     "time": "2026-12-02T15:02:00-05:00",
+     "status": "success",
+     "detail": "Tomorrow's list sent to WhatsApp"
+    },
+    {
+     "time": "2026-12-01T15:15:23-05:00",
+     "status": "success",
+     "detail": "Tomorrow's list sent to WhatsApp"
+    },
+    {
+     "time": "2026-12-01T15:10:25-05:00",
+     "status": "success",
+     "detail": "Tomorrow's list sent to WhatsApp"
+    },
+    {
+     "time": "2026-12-01T15:02:03-05:00",
+     "status": "failed",
+     "detail": "Run failed, details in the log on Benny-PC"
+    }
+   ]
+  },
+  {
+   "id": "shot",
+   "name": "Tracker Screenshot (WhatsApp)",
+   "schedule": "9:45 AM, Mon\u2013Wed",
+   "status": "test",
+   "detail": "Test: sent to the test chat",
+   "last_run": "2026-12-02T13:54:28-05:00",
+   "today_runs": 0,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-02T13:54:28-05:00",
+     "status": "test",
+     "detail": "Test: sent to the test chat"
+    },
+    {
+     "time": "2026-12-02T13:52:42-05:00",
+     "status": "test",
+     "detail": "Preview, nothing sent"
+    },
+    {
+     "time": "2026-12-02T13:29:16-05:00",
+     "status": "success",
+     "detail": "Single send by hand"
+    },
+    {
+     "time": "2026-12-02T13:26:23-05:00",
+     "status": "test",
+     "detail": "Test: sent to the test chat"
+    },
+    {
+     "time": "2026-12-02T13:24:29-05:00",
+     "status": "test",
+     "detail": "Dry run, nothing sent"
+    }
+   ]
+  },
+  {
+   "id": "bpcon",
+   "name": "BP CON Count",
+   "schedule": "11:30 AM, Mon",
+   "status": "test",
+   "detail": "Test: sent to the test chat",
+   "last_run": "2026-12-03T13:20:03-05:00",
+   "today_runs": 0,
+   "today_failed": 0,
+   "runs": [
+    {
+     "time": "2026-12-03T13:20:03-05:00",
+     "status": "test",
+     "detail": "Test: sent to the test chat"
+    },
+    {
+     "time": "2026-12-03T12:55:35-05:00",
+     "status": "test",
+     "detail": "Layout check, nothing sent"
+    },
+    {
+     "time": "2026-12-03T12:11:56-05:00",
+     "status": "test",
+     "detail": "Test: sent to the test chat"
+    },
+    {
+     "time": "2026-12-03T11:47:01-05:00",
+     "status": "test",
+     "detail": "Dry run, nothing sent"
+    },
+    {
+     "time": "2026-12-03T11:11:32-05:00",
+     "status": "test",
+     "detail": "Preview, nothing sent"
+    }
+   ]
+  }
+ ]
+}
